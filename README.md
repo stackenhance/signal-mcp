@@ -1,4 +1,6 @@
 # Signal by StackEnhance — MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stackenhance-signal-mcp-c4207d6c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stackenhance-signal-mcp-c4207d6c)
+
 
 [![mcptry](https://mcptry.com/badge/com.stackenhance/signal)](https://mcptry.com/servers/com.stackenhance/signal)
 [![Signal by StackEnhance — MCP server on AI Agents Listing](https://aiagentslisting.com/signal-by-stackenhance-mcp-server/badge.svg?claim=affee4457caec0e7e02a1035a4b4b649)](https://aiagentslisting.com/mcp/signal-by-stackenhance-mcp-server)
